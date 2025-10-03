@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Drill 1</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #f0f9ff);
+            padding: 40px;
+            max-width: 450px;
+            margin: auto;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            background-color: #ffffff;
+            box-shadow: 0 8px 20px rgba(0, 51, 102, 0.15);
+        }
+
+        h2 {
+            text-align: center;
+            color: #1e3a8a;
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 15px;
+            margin-bottom: 5px;
+            color: #334155;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 18px;
+            border: 1px solid #94a3b8;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        input:focus {
+            border-color: #3b82f6;
+            box-shadow: 0 0 6px rgba(59, 130, 246, 0.4);
+            outline: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #3b82f6;
+            color: white;
+            font-size: 16px;
+            font-weight: 500;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+
+        button:hover {
+            background-color: #2563eb;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        #average, #result {
+            font-weight: bold;
+            color: #1e40af;
+        }
+
+        .output-box {
+            background: #eff6ff;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 20px;
+            border: 1px solid #bfdbfe;
+        }
+    </style>
+</head>
+<body>
+    <h2>Simple Average Finder</h2>
+    <p>Score 1:</p>
+    <input id="score1" type="text">
+    <p>Score 2:</p>
+    <input id="score2" type="text">
+    <button py-click="compute_average">Compute</button>
+    <div class="output-box">
+        <p>Average: <span id="average"></span></p>
+        <p>Passed? <span id="result"></span></p>
+    </div>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
